@@ -20312,17 +20312,17 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-activemq6</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-activemq</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-amqp</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -20647,7 +20647,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-aws2-sns</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
         <exclusions>
           <exclusion>
             <groupId>commons-logging</groupId>
@@ -20658,7 +20658,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-aws2-sqs</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
         <exclusions>
           <exclusion>
             <groupId>commons-logging</groupId>
@@ -20757,7 +20757,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-azure-storage-datalake</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.4</version>
         <exclusions>
           <exclusion>
             <groupId>com.azure</groupId>
@@ -20865,7 +20865,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-cassandraql</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
         <exclusions>
           <exclusion>
             <groupId>org.apache.cassandra</groupId>
@@ -20937,7 +20937,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-cometd</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -20952,7 +20952,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-consul</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.1</version>
         <exclusions>
           <exclusion>
             <groupId>org.checkerframework</groupId>
@@ -20998,12 +20998,12 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-couchbase</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-couchdb</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
         <exclusions>
           <exclusion>
             <groupId>com.squareup.okhttp3</groupId>
@@ -21053,7 +21053,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-cxf-soap</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
         <exclusions>
           <exclusion>
             <groupId>com.google.code.findbugs</groupId>
@@ -21320,7 +21320,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-elasticsearch-rest-client</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
         <exclusions>
           <exclusion>
             <groupId>commons-logging</groupId>
@@ -21781,7 +21781,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-hazelcast</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -21906,7 +21906,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-infinispan</artifactId>
-        <version>4.18.0</version>
+        <version>4.20.0</version>
         <exclusions>
           <exclusion>
             <groupId>org.slf4j</groupId>
@@ -21926,7 +21926,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-irc</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -22018,7 +22018,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-jira</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
         <exclusions>
           <exclusion>
             <groupId>commons-logging</groupId>
@@ -22037,7 +22037,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-jms</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
         <exclusions>
           <exclusion>
             <groupId>org.apache.camel</groupId>
@@ -22157,7 +22157,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-kafka</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
         <exclusions>
           <exclusion>
             <groupId>org.lz4</groupId>
@@ -22173,7 +22173,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-keycloak</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -22188,7 +22188,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-knative</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.4</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -22226,7 +22226,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-langchain4j-agent</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -22271,7 +22271,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-langchain4j-tools</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -22296,7 +22296,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-leveldb</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
         <exclusions>
           <exclusion>
             <groupId>org.checkerframework</groupId>
@@ -22317,7 +22317,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-lucene</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -22337,7 +22337,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-mail</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.4</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -22508,17 +22508,17 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-nats</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-netty-http</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-netty</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -22729,7 +22729,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-pqc</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -22909,7 +22909,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-salesforce</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
         <exclusions>
           <exclusion>
             <groupId>com.google.android</groupId>
@@ -22988,12 +22988,12 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-sjms2</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-sjms</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -23104,7 +23104,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-sql</artifactId>
-        <version>4.18.0</version>
+        <version>4.22.0</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -23291,7 +23291,7 @@
       <dependency>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-vertx-http</artifactId>
-        <version>4.18.0</version>
+        <version>4.18.3</version>
       </dependency>
       <dependency>
         <groupId>org.apache.camel</groupId>
@@ -24530,7 +24530,7 @@
       <dependency>
         <groupId>org.asynchttpclient</groupId>
         <artifactId>async-http-client</artifactId>
-        <version>2.12.4</version>
+        <version>2.16.0</version>
         <exclusions>
           <exclusion>
             <groupId>com.sun.activation</groupId>
